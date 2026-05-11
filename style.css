@@ -1,0 +1,59 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #06B6D4;
+}
+th, td {
+  padding: 35px;
+  text-align: left;
+  border-bottom: 5px solid #1F2937;
+  width: 50px;
+  height: 50px;
+  margin: 10px;
+  border: 1px solid #06B6D4;
+}
+body {
+  font-family: 'Segoe UI',Arial, Sans-Serif;
+  background-color: white;
+  margin: 0;
+  padding: 25px;
+  color: black;
+}
+.image-container {
+  text-align: center;
+  margin-bottom: 400px;
+}
+img {
+  border-radius: 10px;
+  border: 5px solid #1E293B;
+  max-width: 100%;
+  height: auto;
+}
+header {
+  background-color: blue;
+  color: aqua;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+div {
+  background-color: black;
+  width: 400px;
+  height: 200px;
+  padding: 15px;
+  border: 25 solid white;
+  margin: 5px;
+}
+h1 {
+  color: aqua;
+  text-align: center;
+}
+p, li, ul {
+  color: black;
+}
+h6 {
+  color: red;
+}
